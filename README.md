@@ -19,3 +19,8 @@ actual build directory you will package. The prototype does not inspect ZIP
 archives, validate the complete manifest schema, or load an extension in a browser.
 
 Contact Jeremy Carter at jeremy@jeremycarter.ca.
+
+## Support development
+
+Use [GitHub Sponsors](https://github.com/sponsors/defcron) to support
+maintenance, additional Manifest V3 fixtures, and release checks for this project.
