@@ -18,7 +18,16 @@ and 2 means the manifest or package could not be read as expected. Check the
 actual build directory you will package. The prototype does not inspect ZIP
 archives, validate the complete manifest schema, or load an extension in a browser.
 
-Contact Jeremy Carter at jeremy@jeremycarter.ca.
+## Book a release review
+
+For ZIP package checks and browser testing, [book a C$1,000 Chrome and Firefox
+release review](https://extension-release-review.defcronyke.workers.dev/#extension-qa).
+The review covers one release, a permission comparison, and up to three agreed
+workflows in both browsers. The booking page includes a sample report and lists
+the available payment options.
+
+Contact [Jeremy Carter](mailto:jeremy@jeremycarter.ca) with your project link and
+target release date.
 
 ## Support development
 
